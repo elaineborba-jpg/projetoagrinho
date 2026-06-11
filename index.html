@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho Conecta</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="logo-area">
+            <h1>Agrinho <span>Conecta</span></h1>
+        </div>
+        <div class="frase-impacto">
+            <blockquote>"Cultivando o conhecimento hoje, para colher um futuro sustentável amanhã."</blockquote>
+        </div>
+    </header>
+
+    <main class="app-content">
+        
+        <section id="missoes" class="tab-content active">
+            <h2>A Jornada do Agrinho</h2>
+            <p class="subtitle">Complete as missões e proteja a natureza!</p>
+            
+            <div class="card-missao">
+                <div class="missao-icon"><i class="fas fa-droplet"></i></div>
+                <div class="missao-info">
+                    <h3>Missão 1: Irrigação Inteligente</h3>
+                    <p>Ajude o jovem agricultor a economizar água na plantação de tomates.</p>
+                    <div class="progress-bar"><span style="width: 40%;"></span></div>
+                </div>
+                <button class="btn-jogar">Jogar</button>
+            </div>
+
+            <div class="card-missao bloqueado">
+                <div class="missao-icon"><i class="fas fa-bug"></i></div>
+                <div class="missao-info">
+                    <h3>Missão 2: Caça às Pragas Biológica</h3>
+                    <p>Bloqueado. Chegue ao nível 2 para liberar.</p>
+                </div>
+                <button class="btn-jogar" disabled><i class="fas fa-lock"></i></button>
+            </div>
+        </section>
+
+        <section id="diario" class="tab-content">
+            <h2>Diário de Campo Digital</h2>
+            <p class="subtitle">Registre suas ações sustentáveis na escola ou em casa.</p>
+            
+            <div class="novo-post">
+                <textarea placeholder="O que você plantou ou reciclou hoje?"></textarea>
+                <div class="post-actions">
+                    <button class="btn-secondary"><i class="fas fa-camera"></i> Foto</button>
+                    <button class="btn-primary">Publicar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="professor" class="tab-content">
+            <h2>Espaço do Professor</h2>
+            <p class="subtitle">Conteúdos alinhados à BNCC e relatórios de progresso.</p>
+            
+            <div class="card-material">
+                <h3><i class="fas fa-file-pdf"></i> Plano de Aula: Biodiversidade</h3>
+                <p>Ensino Fundamental II - Ciências e Geografia.</p>
+                <button class="btn-download">Baixar PDF</button>
+            </div>
+        </section>
+
+        <section id="enciclopedia" class="tab-content">
+            <h2>Enciclopédia Verde</h2>
+            <p class="subtitle">Seu guia rápido sobre a fauna, flora e o solo.</p>
+            
+            <div class="grid-enciclopedia">
+                <div class="item-verde">
+                    <i class="fas fa-seedling"></i>
+                    <h4>Compostagem</h4>
+                </div>
+                <div class="item-verde">
+                    <i class="fas fa-cloud-rain"></i>
+                    <h4>Ciclo da Água</h4>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <button class="nav-item active" data-tab="missoes">
+            <i class="fas fa-gamepad"></i>
+            <span>Missões</span>
+        </button>
+        <button class="nav-item" data-tab="diario">
+            <i class="fas fa-book"></i>
+            <span>Diário</span>
+        </button>
+        <button class="nav-item" data-tab="professor">
+            <i class="fas fa-chalkboard-user"></i>
+            <span>Professor</span>
+        </button>
+        <button class="nav-item" data-tab="enciclopedia">
+            <i class="fas fa-leaf"></i>
+            <span>Enciclopédia</span>
+        </button>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
